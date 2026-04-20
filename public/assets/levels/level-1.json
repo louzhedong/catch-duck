@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "trayCapacity": 7,
+  "matchCount": 3,
+  "boardRadius": 170,
+  "items": [
+    { "itemId": "apple", "count": 3 },
+    { "itemId": "orange", "count": 3 },
+    { "itemId": "watermelon", "count": 3 },
+    { "itemId": "corn", "count": 3 },
+    { "itemId": "chili", "count": 3 },
+    { "itemId": "thermos", "count": 3 },
+    { "itemId": "flashlight", "count": 3 },
+    { "itemId": "egg", "count": 3 }
+  ],
+  "boosters": ["undo", "shuffle"]
+}
